@@ -22,5 +22,7 @@
 .project-detail__video iframe{display:block;width:100%;height:100%;border:0}
 .project-detail__continuation{position:relative;width:100%;aspect-ratio:3840/18894;margin:0;overflow:hidden}
 .project-detail__continuation img{position:absolute;top:0;left:0;display:block;width:100%;height:auto;transform:translateY(-10.2593%)}
+.project-detail__page{width:100%;margin:0}
+.project-detail__page img{display:block;width:100%;height:auto}
 .project-detail__visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 @media(max-width:760px){.project-detail{padding-top:5.5rem}}
