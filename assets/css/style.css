@@ -26,5 +26,5 @@
 .project-detail__page img{display:block;width:100%;height:auto}
 .project-detail__visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 @media(max-width:760px){.project-detail{padding-top:5.5rem}}
-@media(max-width:760px){.work-more a{font-size:1.05rem;white-space:nowrap}}
+@media(max-width:760px){.work-more a{gap:.7rem;font-size:clamp(.86rem,4vw,1rem);white-space:nowrap}}
 .project-art--four{background:#dfe7e3;color:#17241f}.project-art--four .project-art__visual{display:grid;place-items:center}.art-four__label{position:absolute;top:8%;left:8%;font-size:clamp(.8rem,1.2vw,1rem);font-weight:500;letter-spacing:.12em}.art-four__title{font-size:clamp(6rem,13vw,12rem);font-weight:500;letter-spacing:-.08em;line-height:1}
