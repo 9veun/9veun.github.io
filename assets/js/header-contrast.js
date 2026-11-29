@@ -2,7 +2,7 @@
   const header = document.querySelector(".site-header");
   const nav = header?.querySelector(".site-nav");
   const pageTopLogo = document.querySelector(".site-brand--page-top .site-brand__logo");
-  const artwork = [...document.querySelectorAll(".project-art, .about__slideshow, .project-detail__slide, .project-detail__video")];
+  const artwork = [...document.querySelectorAll(".project-art, .about__slideshow, .project-detail__slide, .project-detail__video, .project-detail__continuation")];
   if (!header || !nav || !artwork.length) return;
 
   let frame = 0;
