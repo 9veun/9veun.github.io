@@ -24,5 +24,10 @@
 .project-detail__continuation img{position:absolute;top:0;left:0;display:block;width:100%;height:auto;transform:translateY(-10.2593%)}
 .project-detail__page{width:100%;margin:0}
 .project-detail__page img{display:block;width:100%;height:auto}
+.project-detail__split{position:relative;width:100%;margin:0;overflow:hidden}
+.project-detail__split--before{aspect-ratio:1920/13970}
+.project-detail__split--after{aspect-ratio:1920/2876}
+.project-detail__split img{position:absolute;top:0;left:0;display:block;width:100%;height:auto}
+.project-detail__split--after img{transform:translateY(-82.9277%)}
 .project-detail__visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 @media(max-width:760px){.project-detail{padding-top:5.5rem}}
