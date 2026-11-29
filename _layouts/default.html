@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f3f2ed">
+    <title>{% if page.title and page.title != 'home' %}{{ page.title | escape }} — {% endif %}{{ site.title | escape }}</title>
+    <meta name="description" content="{{ site.description | escape }}">
+    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+    <header class="site-header">
+      <a class="site-brand" href="{{ '/' | relative_url }}" aria-label="9veun 포트폴리오 홈"><img class="site-brand__logo" src="{{ '/assets/images/9veun-logo.png' | relative_url }}" alt="9VEUN"></a>
+      <nav class="site-nav" aria-label="주요 메뉴">
+        <a href="{{ '/' | relative_url }}#work">WORK</a>
+        <a href="{{ '/' | relative_url }}#contact">CONTACT</a>
+      </nav>
+      <span class="site-header__availability"><i></i> OPEN TO OPPORTUNITIES</span>
+    </header>
+    <main id="main">
+      {{ content }}
+    </main>
+    <footer class="site-footer">
+      <a class="site-brand" href="{{ '/' | relative_url }}"><img class="site-brand__logo" src="{{ '/assets/images/9veun-logo.png' | relative_url }}" alt="9VEUN"></a>
+      <nav class="site-footer__links" aria-label="연락 링크"><a href="https://instagram.com/ooonhwa_" target="_blank" rel="noreferrer">Instagram ↗</a><a href="https://notefolio.net/oonhwa" target="_blank" rel="noreferrer">Notefolio ↗</a><a href="mailto:ggveun@gmail.com">Email ↗</a></nav>
+    </footer>
+  </body>
+</html>

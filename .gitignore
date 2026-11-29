@@ -1,0 +1,10 @@
+_site/
+.jekyll-cache/
+.sass-cache/
+.bundle/
+vendor/
+
+# Workshop planning notes are not part of the starter template.
+github_pages_workshop_plan.md
+# The original video is hosted by YouTube; keep the local copy out of GitHub Pages.
+assets/images/bihwan-film.mp4
